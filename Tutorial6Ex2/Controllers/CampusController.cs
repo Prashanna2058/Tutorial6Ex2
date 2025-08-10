@@ -13,7 +13,7 @@ namespace Tutorial6Ex2.Controllers
         // GET: /Campus/Locations
         public string Locations()
         {
-            return "Sydney, Australia.";
+            return "Location of this Campus is Sydney, Australia.";
         }
     }
 }
